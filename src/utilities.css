@@ -1,0 +1,12 @@
+.text-center{text-align:center}
+.text-muted{color:var(--secondary)}
+.u-mt-8{margin-top:8px}
+.u-mt-16{margin-top:16px}
+.u-p-8{padding:8px}
+.u-rounded{border-radius:999px}
+.shadow-sm{box-shadow:var(--shadow-sm)}
+.shadow-md{box-shadow:var(--shadow-md)}
+.d-block{display:block}
+.d-inline{display:inline-block}
+.mr-8{margin-right:8px}
+.flex-col{display:flex;flex-direction:column}

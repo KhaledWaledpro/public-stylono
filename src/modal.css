@@ -1,0 +1,7 @@
+.modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:flex;align-items:center;justify-content:center;z-index:9999;display:none}
+.modal-backdrop.active{display:flex}
+.modal{background:var(--card-bg);border-radius:12px;max-width:720px;width:100%;padding:20px;box-shadow:var(--shadow-md)}
+.modal-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.modal-title{font-size:1.125rem;font-weight:700}
+.modal-body{padding-top:6px;padding-bottom:6px}
+.modal-close{background:transparent;border:0;cursor:pointer;font-size:18px;padding:6px;border-radius:8px}

@@ -1,0 +1,7 @@
+.card{background:var(--card-bg);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm);transition:var(--transition);overflow:hidden;}
+.card--lift{transition:var(--transition);will-change:transform}
+.card--lift:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+.card-title{font-size:1.125rem;margin:0 0 8px;font-weight:700}
+.card-sub{font-size:.95rem;color:var(--secondary);margin-bottom:12px}
+.card-row{display:flex;gap:12px;align-items:center}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:700;font-size:.75rem;background:rgba(99,102,241,0.12);color:var(--primary)}

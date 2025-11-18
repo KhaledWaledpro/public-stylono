@@ -1,0 +1,6 @@
+.navbar{background:transparent;padding:12px 0}
+.navbar .brand{font-weight:800;font-size:18px;color:var(--primary)}
+.navbar .nav{display:flex;gap:14px;align-items:center}
+.navbar .nav a{padding:8px 12px;border-radius:10px;transition:var(--transition)}
+.navbar .nav a:hover{background:rgba(15,23,42,0.04)}
+.navbar .cta{padding:8px 14px;border-radius:10px}
